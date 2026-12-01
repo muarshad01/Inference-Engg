@@ -1,3 +1,7 @@
+#### [The Good and Evil of the Key-Value Cache](https://pods.vizuara.ai/courses/ai-in-production/kv-cache-the-necessary-evil-of-llm-inference/article?_sc=NjE2OTkxNyMyODYyODQ%3D&utm_campaign=pod-kv-cache-dec26&utm_medium=email&utm_source=brevo)
+
+***
+
 ## Lecture-2: KV Cache
 * __Need__ of KV Cache
 * __Benefits__ of KV Cache
